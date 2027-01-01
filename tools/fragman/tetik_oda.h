@@ -1,0 +1,2 @@
+#define KBOT 0
+#define TETIK tipyap(oolay==M_TURKU?4:0); ktet(0,"o_tam",150,80,ost==O_DALGA&&okomb>=14&&ovurt==11&&our_>=2&&(oolay==M_DOMATES||oolay==M_SPAM)&&odogan>12); ktet(1,"o_ko",90,100,ost==O_KAPAK&&ot==60); ktet(2,"o_turku",60,130,ost==O_DALGA&&oolay==M_TURKU&&odogan==8); ktet(3,"o_cocuk",50,90,okid==2&&okidt==5); ktet(4,"o_seri",60,110,oferyat==40); ktet(5,"o_devrik",60,120,oolay==M_DEVRIK&&ost==O_DALGA&&odogan==9);
