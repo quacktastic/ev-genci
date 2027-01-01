@@ -1,5 +1,10 @@
 # Ev Genci
 
+A comedy arcade game in Turkish about a smug stay-at-home streamer.
+Written in C with one shared codebase for browser, PS Vita and Linux.
+24 restaurant levels, several game modes and a character creator.
+Built with Claude Code. Play it in your browser via the link below.
+
 **[▶ Tarayıcıda oyna](https://quacktastic.github.io/ev-genci/)** (telefonda da çalışır)
 
 Tarayıcı, PS Vita ve Linux için ev yapımı bir oyun. Odasından yayın yapan, gıcık, kibirli ve hep bahanesi olan bir ev gencini yönetirsin: hesabı ödemeden kaçar, scooter sürer, bulaşıkçılara bağırır, trollere terlik atar.
